@@ -37,7 +37,7 @@ h1,h2,h3{font-family:var(--fd);line-height:1.04;margin:0;letter-spacing:-.025em}
 .hi{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 16px 6px 12px;font-weight:700;font-size:.85rem;box-shadow:0 6px 18px -8px rgba(27,19,64,.3)}
 .hi i{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.2);animation:pulse 1.6s infinite}
 @keyframes pulse{50%{opacity:.35}}
-.hero h1{font-size:clamp(3rem,10vw,7.6rem);font-weight:800;margin:22px 0 18px}
+.hero h1{font-size:clamp(2.8rem,7.2vw,5.4rem);font-weight:800;margin:22px 0 18px}
 .hero h1 em{font:italic 400 1.1em var(--fs);letter-spacing:-.01em;color:var(--pink)}
 .lead{font-size:clamp(1.05rem,2.1vw,1.3rem);max-width:640px;margin:0 0 28px;color:var(--mute)}
 .lead b{color:var(--ink)}
@@ -156,7 +156,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   </div>
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><b>5</b><span>projects &amp; lab series</span></div>
+      <div class="stat"><b>6</b><span>projects &amp; lab series</span></div>
       <div class="stat"><b>8</b><span>areas I’m exploring</span></div>
       <div class="stat"><b>2028</b><span>expected graduation</span></div>
     </div>
@@ -182,6 +182,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   </div>
 </div></section>
 
+<section id="org" style="padding-top:0"><div class="wrap">
+  <div class="sh rv"><span class="tag">Organization</span><h2>Beyond the classroom</h2></div>
+  <div class="sk" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <div class="card rv"><h3>Staff, Commission 3 — Legislative Body</h3><p style="margin:0 0 10px">HMST, Universitas Pendidikan Indonesia</p><div class="ts"><span class="t">2025 – 2026</span></div></div>
+    <div class="card rv"><h3>Staff, Entrepreneurship Dept. — Executive Body</h3><p style="margin:0 0 10px">HMST, Universitas Pendidikan Indonesia</p><div class="ts"><span class="t">2024 – 2025</span></div></div>
+  </div>
+</div></section>
+
 <section id="interests"><div class="wrap">
   <div class="sh rv"><span class="tag">02 — Interests</span><h2>What I nerd out on</h2><p>Tap a topic to highlight it.</p></div>
   <div class="chips rv" id="chips"></div>
@@ -197,11 +205,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <span class="cat">★ Featured · Research &amp; Machine Learning</span>
       <h3>Machine Learning-Based DDoS Detection Research</h3>
       <div class="in">
-        <div><p>Academic research on detecting DDoS attacks with machine learning approaches.</p>
+        <div><p>First-author research on cross-dataset generalization of ML-based DDoS detection in Software-Defined Networks, using InSDN and CIC-DDoS2019. Unpublished manuscript.</p>
           <div class="ts"><span class="t">Data Analysis</span><span class="t">Machine Learning</span><span class="t">Network Security</span><span class="t">Quantitative Research</span></div></div>
-        <div><h4>What I did</h4><ul><li>Analysed and interpreted research findings.</li><li>Contributed to writing the scientific paper.</li><li>Explored ML approaches for network security.</li></ul></div>
+        <div><h4>What I did</h4><ul><li>Preprocessed and analysed cross-domain traffic datasets.</li><li>Benchmarked Random Forest and XGBoost with Balanced Accuracy, ROC-AUC, PR-AUC and F1-score.</li><li>Wrote the research manuscript as first author.</li></ul></div>
       </div>
-      <span class="who">Academic research</span>
+      <span class="who">First author · Oct – Dec 2026</span>
     </article>
     <article class="card p rv" data-c="web">
       <span class="cat">Web &amp; Product Research</span>
@@ -239,6 +247,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <div class="ts"><span class="t">Oscilloscope</span><span class="t">RC Time Constant</span><span class="t">Linear Regression</span></div>
       <span class="who">Group lab experience</span>
     </article>
+    <article class="card p rv" data-c="lab">
+      <span class="cat">Transmission Lines &amp; Antennas</span>
+      <h3>Slotted Line Experiment</h3>
+      <p>Measurement setup development and analysis on transmission lines and antennas.</p>
+      <h4>Hands-on</h4>
+      <ul><li>Built the VSWR measurement setup.</li><li>Took precision signal measurements.</li><li>Quantitative analysis to validate telecom system parameters.</li></ul>
+      <div class="ts"><span class="t">VSWR</span><span class="t">Transmission Lines</span><span class="t">Antennas</span></div>
+      <span class="who">Apr – Jun 2026 · UPI</span>
+    </article>
   </div>
 </div></section>
 
@@ -252,7 +269,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 </div></section>
 
 <section id="certs"><div class="wrap">
-  <div class="sh rv"><span class="tag">05 — Certifications</span><h2>Always learning</h2><p>Foundations in cloud computing, AI and data science.</p></div>
+  <div class="sh rv"><span class="tag">05 — Certifications</span><h2>Always learning</h2><p>Cloud computing, AI and data science, verified.</p></div>
   <div class="certs" id="certGrid"></div>
 </div></section>
 
@@ -277,9 +294,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 <script>
 // ---- Edit these ----
 var CERTS=[
-  {title:"Cloud Computing Fundamentals",area:"Cloud",note:"Foundational certification"},
-  {title:"Artificial Intelligence Fundamentals",area:"AI",note:"Foundational certification"},
-  {title:"Data Science Foundations",area:"Data",note:"Foundational certification"}
+  {title:"Overview of AI",org:"Huawei ICT Academy",date:"November 2026"},
+  {title:"Membangun Aplikasi Gen AI dengan Microsoft Azure",org:"Dicoding Indonesia",date:"September 2026"},
+  {title:"Belajar Penerapan Data Science dengan Microsoft Fabric",org:"Dicoding Indonesia",date:"September 2026"},
+  {title:"Google Cloud Computing Foundations Certificate",org:"Google",date:"December 2025"}
 ];
 var INTERESTS=[["Computer Networking","Architectures, protocols & traffic behavior"],["Telecommunications","Optical transmission & signal systems"],["Machine Learning","Classification & pattern detection"],["Artificial Intelligence","Applied & generative AI workflows"],["Data Processing","Structuring datasets for analysis"],["Data Analytics","Turning data into insights"],["Network Security","Anomaly detection & ML-based DDoS defense"],["Internet of Things","Sensor monitoring & hardware integration"]];
 // --------------------
@@ -288,7 +306,7 @@ $("#yr").textContent=new Date().getFullYear();
 $("#tk").innerHTML=(function(){var h=INTERESTS.map(function(i){return "<span>"+i[0]+"</span>"}).join("");return h+h})();
 $("#chips").innerHTML=INTERESTS.map(function(i){return '<button class="chip">'+i[0]+'<small>'+i[1]+'</small></button>'}).join("");
 $$(".chip").forEach(function(c){c.onclick=function(){c.classList.toggle("on")}});
-$("#certGrid").innerHTML=CERTS.map(function(c,i){return '<article class="card cert rv"><span class="n">0'+(i+1)+'</span><h3>'+c.title+'</h3><p>'+c.area+' · '+c.note+'</p></article>'}).join("");
+$("#certGrid").innerHTML=CERTS.map(function(c,i){return '<article class="card cert rv"><span class="n">0'+(i+1)+'</span><h3>'+c.title+'</h3><p>'+c.org+' · '+c.date+'</p></article>'}).join("");
 $$(".f").forEach(function(b){b.onclick=function(){$$(".f").forEach(function(x){x.classList.remove("on")});b.classList.add("on");var f=b.dataset.f;$$(".p").forEach(function(p){p.hidden=!(f==="all"||p.dataset.c===f)})}});
 var tg=$("#tog"),ls=$("#links");tg.onclick=function(){var o=ls.classList.toggle("open");tg.setAttribute("aria-expanded",o)};
 $$("#links a").forEach(function(a){a.onclick=function(){ls.classList.remove("open")}});
